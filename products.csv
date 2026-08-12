@@ -1,0 +1,81 @@
+product_id,product_name,category,brand,cost_price,list_price
+P0001,Wireless Speaker 01,Electronics,Luma,3618.51,7347.27
+P0002,Slides 02,Footwear,CasaCraft,2349.93,4582.53
+P0003,Premium Kurta 03,Fashion,UrbanMuse,3892.18,7864.85
+P0004,Body Scrub 04,Beauty,NovaNest,2571.16,5750.66
+P0005,Casual Sneakers 05,Footwear,NovaNest,1999.52,4242.33
+P0006,Herbal Face Wash 06,Beauty,NovaNest,708.25,1343.68
+P0007,Panch Style Wrap Dress 07,Fashion,Luma,1922.01,3585.85
+P0008,Panch Style Wrap Dress 08,Fashion,UrbanMuse,3369.23,6824.85
+P0009,Premium Kurta 09,Fashion,Viva,4165.47,7748.34
+P0010,Loafers 10,Footwear,Viva,1319.64,2457.17
+P0011,Lip Care 11,Beauty,Luma,1759.75,2577.46
+P0012,Loafers 12,Footwear,NovaNest,904.33,1452.95
+P0013,Comfort Sandals 13,Footwear,Viva,3185.57,6019.65
+P0014,Desk Lamp 14,Electronics,TrendHive,4330.8,9486.13
+P0015,Panch Style Wrap Dress 15,Fashion,TrendHive,2974.05,5058.43
+P0016,Everyday Dress 16,Fashion,UrbanMuse,2872.58,5516.44
+P0017,Wall Decor 17,Home & Living,NovaNest,2602.33,4581.31
+P0018,Hydra Cream 18,Beauty,Luma,625.94,966.65
+P0019,Power Bank 19,Electronics,CasaCraft,3350.39,7747.67
+P0020,Storage Basket 20,Home & Living,CasaCraft,2808.71,6233.11
+P0021,Casual Sneakers 21,Footwear,CasaCraft,3061.28,4655.11
+P0022,Cushion Set 22,Home & Living,TrendHive,4069.95,8537.98
+P0023,Wireless Speaker 23,Electronics,Luma,3581.83,6314.13
+P0024,Heels 24,Footwear,CasaCraft,3568.89,8370.35
+P0025,Panch Style Wrap Dress 25,Fashion,NovaNest,4190.53,7216.76
+P0026,Panch Style Wrap Dress 26,Fashion,NovaNest,4457.22,7420.67
+P0027,Classic Top 27,Fashion,CasaCraft,2720.45,5335.08
+P0028,Panch Style Wrap Dress 28,Fashion,Aurelia,712.75,1569.2
+P0029,Wall Decor 29,Home & Living,CasaCraft,2201.3,3573.3
+P0030,Glow Serum 30,Beauty,Aurelia,3597.3,7512.83
+P0031,Table Lamp 31,Home & Living,UrbanMuse,367.83,553.68
+P0032,Slides 32,Footwear,UrbanMuse,491.77,1119.78
+P0033,Linen Co-ord 33,Fashion,NovaNest,535.42,815.43
+P0034,Wall Decor 34,Home & Living,Luma,3356.9,7629.59
+P0035,Linen Co-ord 35,Fashion,TrendHive,2379.96,4502.23
+P0036,Body Scrub 36,Beauty,Luma,1817.82,3368.93
+P0037,Wall Decor 37,Home & Living,NovaNest,698.87,1625.56
+P0038,Loafers 38,Footwear,NovaNest,3362.02,7871.65
+P0039,Glow Serum 39,Beauty,Luma,1614.33,3285.42
+P0040,Everyday Dress 40,Fashion,TrendHive,1377.63,2155.17
+P0041,Lip Care 41,Beauty,NovaNest,3022.36,5759.27
+P0042,Panch Style Wrap Dress 42,Fashion,Viva,2625.8,5057.94
+P0043,Premium Kurta 43,Fashion,Viva,1790.25,3424.75
+P0044,Smart Earbuds 44,Electronics,TrendHive,2976.32,5841.15
+P0045,Premium Kurta 45,Fashion,NovaNest,1402.69,2057.54
+P0046,Bed Cover 46,Home & Living,Viva,3628.03,7582.96
+P0047,Power Bank 47,Electronics,UrbanMuse,1224.61,2560.85
+P0048,Cushion Set 48,Home & Living,Aurelia,925.06,1437.47
+P0049,Everyday Dress 49,Fashion,NovaNest,3575.37,7019.22
+P0050,Comfort Sandals 50,Footwear,Aurelia,3258.54,6391.71
+P0051,Herbal Face Wash 51,Beauty,CasaCraft,1026.22,2118.33
+P0052,Statement Earrings 52,Accessories,Viva,744.04,1136.04
+P0053,Hydra Cream 53,Beauty,NovaNest,3813.2,7679.22
+P0054,Table Lamp 54,Home & Living,UrbanMuse,3550.54,6045.42
+P0055,Glow Serum 55,Beauty,TrendHive,1640.84,3127.94
+P0056,Body Scrub 56,Beauty,UrbanMuse,3047.34,6539.56
+P0057,Classic Top 57,Fashion,Aurelia,777.68,1621.53
+P0058,Lip Care 58,Beauty,TrendHive,2404.95,3744.54
+P0059,Heels 59,Footwear,UrbanMuse,329.6,653.29
+P0060,Power Bank 60,Electronics,UrbanMuse,1914.31,4445.42
+P0061,Everyday Dress 61,Fashion,UrbanMuse,568.08,903.87
+P0062,Smart Earbuds 62,Electronics,Luma,2269.38,5032.61
+P0063,Heels 63,Footwear,TrendHive,2042.15,4252.36
+P0064,Desk Lamp 64,Electronics,UrbanMuse,2138.64,4590.81
+P0065,Linen Co-ord 65,Fashion,Viva,442.66,754.19
+P0066,Slides 66,Footwear,Viva,1786.87,3053.94
+P0067,Lip Care 67,Beauty,UrbanMuse,3465.06,7849.81
+P0068,Bed Cover 68,Home & Living,Aurelia,1817.89,3224.66
+P0069,Storage Basket 69,Home & Living,UrbanMuse,3289.48,4956.31
+P0070,Wallet 70,Accessories,Viva,1820.28,3623.33
+P0071,Comfort Sandals 71,Footwear,UrbanMuse,2048.77,3200.87
+P0072,Heels 72,Footwear,CasaCraft,2646.54,5734.88
+P0073,Linen Co-ord 73,Fashion,TrendHive,4290.4,8699.09
+P0074,Heels 74,Footwear,CasaCraft,712.66,1594.4
+P0075,Panch Style Wrap Dress 75,Fashion,Luma,389.88,840.72
+P0076,Herbal Face Wash 76,Beauty,Aurelia,2833.82,4394.98
+P0077,Wall Decor 77,Home & Living,CasaCraft,4283.66,7680.45
+P0078,Cushion Set 78,Home & Living,Luma,4456.32,9568.18
+P0079,Power Bank 79,Electronics,NovaNest,2307.7,4212.95
+P0080,Table Lamp 80,Home & Living,TrendHive,2239.35,5206.78
